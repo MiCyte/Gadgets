@@ -718,9 +718,9 @@
     },
     {
       "package_id": "quiar",
-      "version": "2.6.1",
-      "label": "Quiar – Freelancer",
-      "summary": "Book work, group it into projects, keep the people you book it for, and see the week. Nothing in it is trade-specific: a job's kind is a node the instance mints for itself.",
+      "version": "2.7.0",
+      "label": "CRM",
+      "summary": "See the week, book work, and keep the people you book it for — the list, their addresses and a map of them. Nothing in it is trade-specific: a job's kind is a node the instance mints for itself.",
       "source": "local",
       "tools": [
         "quiar",
