@@ -108,7 +108,7 @@
       "id": "director",
       "kind": "app",
       "label": "Director",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "summary": "The instances this host established, each one's profile in the registry, a way to establish another, and the entity table. For an instance that hosts others; it holds the registrar's legal-entity document.",
       "icon": "director",
       "micyte_version": "0.6.0",
@@ -140,11 +140,11 @@
         "services": []
       },
       "declaration": {
-        "path": "declarations/director-1.0.1.micytepkg.json",
+        "path": "declarations/director-1.0.2.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2920,
-        "sha256": "65e5912410aef91723b85fd887b5be09a008a9cfbba342dfedcfbd451142c5fc",
-        "digest": "sha256:512e4f373f0843d53ab4c7a72ed64c9214e8556bd02c8ff29503389bf420fbb3"
+        "sha256": "a68cab8c37cadcd289543ff29aa562b988f27050a5df0657a3a9f68a66024f13",
+        "digest": "sha256:e7d0d79d123a7d402f7ef5e86e3bcd55a530ff3c2363901e97a8e25fbdf5a2af"
       },
       "package": null
     },
