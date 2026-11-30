@@ -4,11 +4,11 @@
   "how_to_verify": "`digest` is sha256 over this declaration canonically serialized, excluding version, label, summary, icon and publishable \u2014 the same value micyte.tools._packages_manifest.declaration_digest computes, which is what an instance compares when it pulls the same declaration over GET /__mss/public/packages. A declaration whose digest does not match the one your instance computes is not the declaration this build published.",
   "publisher": "micyte.com",
   "micyte_version": "0.6.0",
-  "generated_at": "2026-11-29T08:51:20Z",
-  "digest": "sha256:894706dcec9d41aa221dcfff70739e1d94cb055ec761db78eb33b5743adfed39",
+  "generated_at": "2026-11-30T04:36:18Z",
+  "digest": "sha256:e75357bc2f370f741cc476fb0e993503143cd39b095854e8c41682308c76143a",
   "package": {
     "package_id": "quiar",
-    "version": "2.8.0",
+    "version": "2.9.0",
     "label": "CRM",
     "summary": "See the week, book work, and keep the people you book it for \u2014 the list, their addresses and a map of them. Nothing in it is trade-specific: a job's kind is a node the instance mints for itself.",
     "source": "local",
@@ -84,6 +84,11 @@
         "sandbox_id": ""
       },
       {
+        "document_kind": "job",
+        "action": "set_job_open",
+        "sandbox_id": ""
+      },
+      {
         "document_kind": "record",
         "action": "create_site",
         "sandbox_id": ""
@@ -132,6 +137,6 @@
     "port_fills": [],
     "publishable": true,
     "descends_from": "",
-    "digest": "sha256:894706dcec9d41aa221dcfff70739e1d94cb055ec761db78eb33b5743adfed39"
+    "digest": "sha256:e75357bc2f370f741cc476fb0e993503143cd39b095854e8c41682308c76143a"
   }
 }

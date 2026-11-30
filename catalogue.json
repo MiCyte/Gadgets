@@ -290,7 +290,7 @@
       "id": "quiar",
       "kind": "app",
       "label": "CRM",
-      "version": "2.8.0",
+      "version": "2.9.0",
       "summary": "See the week, book work, and keep the people you book it for — the list, their addresses and a map of them. Nothing in it is trade-specific: a job's kind is a node the instance mints for itself.",
       "icon": "quiar",
       "micyte_version": "0.6.0",
@@ -342,11 +342,11 @@
         "services": []
       },
       "declaration": {
-        "path": "declarations/quiar-2.8.0.micytepkg.json",
+        "path": "declarations/quiar-2.9.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
-        "bytes": 5239,
-        "sha256": "4c0249076ffc850afaeb65020cf89ba898b7dbc3e6d36998d4b9f4fded43bb8a",
-        "digest": "sha256:894706dcec9d41aa221dcfff70739e1d94cb055ec761db78eb33b5743adfed39"
+        "bytes": 5347,
+        "sha256": "84ea8e5de3fb5299c8837258978aa83de9bf4560e58b44dd95d46c98b1d999e2",
+        "digest": "sha256:e75357bc2f370f741cc476fb0e993503143cd39b095854e8c41682308c76143a"
       },
       "package": null
     },
