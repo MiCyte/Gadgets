@@ -60,7 +60,7 @@
         "path": "declarations/brevat-1.3.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 5037,
-        "sha256": "595381192acad1f9a0239b32e0be62fafea63a4c6bca979def625b52f7325045",
+        "sha256": "cbe76555c41cf03112e8f34daa436823133a0b229b2d8bca7ab5643d3cfbbc36",
         "digest": "sha256:5c3be99bdb9fb8b26f0e15632c7dbdec636ef2786f8b1ce41460e6a56fa7af26"
       },
       "package": null
@@ -99,7 +99,7 @@
         "path": "declarations/enchir-1.2.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2591,
-        "sha256": "1b62121467c9719cb7ccdc63417cbfc95f2f34b0f702498ec30f55645159801d",
+        "sha256": "f6e9c157715a2ba3ed9ee15bbfa97659ed8d2b9d0e933aa62fd1166262bc5fc5",
         "digest": "sha256:179181be9dd35b64cd77b874ac3e92f9fc1902c2085e97555018bb3fdd3f976f"
       },
       "package": null
@@ -143,7 +143,7 @@
         "path": "declarations/director-1.0.4.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2689,
-        "sha256": "770fe93cc1e3c187ce2aff3c97591359cbf5f9b63ca6aaad4071617e1884e0de",
+        "sha256": "d044614c7a578d98a3b1c2aa213a19e2d74160d43fd0731ea985b1465c208645",
         "digest": "sha256:e7d9b956fe841dc4093cd0b9dba9d222378a32481aeb2cf281e05c713005f41b"
       },
       "package": null
@@ -192,7 +192,7 @@
         "path": "declarations/oveure-1.3.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 6135,
-        "sha256": "1a7c5dd485391f9d5b52c54a61b83ba1687e67b54708e26f4f2d513d57f7ddad",
+        "sha256": "f45cb2201eb359f1e0b0cb8a05b0085338e51af54a848daa1c5de1097af562b3",
         "digest": "sha256:1b0958316b89300d2192c2167af23ed55a21ee436695fb19cdb29584f488ec81"
       },
       "package": null
@@ -234,7 +234,7 @@
         "path": "declarations/almanac-1.1.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2320,
-        "sha256": "af52ce2068e425b1faf81d99e785138fe28031a969cfcdfa364df362d1a25574",
+        "sha256": "bec93d997ff88aadfc278089ae06c8c9242c34a533a70c87eda16dbb7adc1a17",
         "digest": "sha256:3aaf18812a345fa0ee002235edc8bd2953635f9a04b6f26f9b03d629489a55c0"
       },
       "package": null
@@ -281,7 +281,7 @@
         "path": "declarations/pim-0.5.1.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 4465,
-        "sha256": "7f6f701242b84735cdf158a2d98635873020f4298ca074acffe84ae95c5f62de",
+        "sha256": "4234689eb2165249f6bb867fda7146f5c4ebecdf930ac32e8dc2d7d039926487",
         "digest": "sha256:70b37b6ccc9efd91e4202cb466c54268a918fa0379b0216a2ad61dad5b6fa765"
       },
       "package": null
@@ -290,7 +290,7 @@
       "id": "quiar",
       "kind": "app",
       "label": "CRM",
-      "version": "2.9.0",
+      "version": "2.9.1",
       "summary": "See the week, book work, and keep the people you book it for — the list, their addresses and a map of them. Nothing in it is trade-specific: a job's kind is a node the instance mints for itself.",
       "icon": "quiar",
       "micyte_version": "0.6.0",
@@ -342,11 +342,11 @@
         "services": []
       },
       "declaration": {
-        "path": "declarations/quiar-2.9.0.micytepkg.json",
+        "path": "declarations/quiar-2.9.1.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 5347,
-        "sha256": "de51464afd03b79d85fa0b59b7159084df10a8b19ec354d9f2b43bfb7feed4d7",
-        "digest": "sha256:e75357bc2f370f741cc476fb0e993503143cd39b095854e8c41682308c76143a"
+        "sha256": "4e658a3f88ecafddfb4e00229e4febc9e3c91afb096bad3e8e12747d84378456",
+        "digest": "sha256:1032e936c8e2d2d58a8b2eac44f224a032fcd7f44902662dd3b1d4498d512e7f"
       },
       "package": null
     },
@@ -384,7 +384,7 @@
         "path": "declarations/claude-1.0.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2377,
-        "sha256": "695289e7eb58c67683f1d1a9076ca37700cc3e2d2f9b5849bdc77ba254bbdd57",
+        "sha256": "60b618125fd80c17ba3df100892e7082003c0bd8e801f183d80ea51f296532e5",
         "digest": "sha256:ae5b2a30cc01a822305592fcc62fb973c24d46a52b3e2c3a35f44011e8db0e84"
       },
       "package": null
@@ -424,7 +424,7 @@
         "path": "declarations/fnd_service-1.8.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 9618,
-        "sha256": "db8fcbc84da49a8ff1ab672ae5878923459441ebce9b764341b7583642afa21f",
+        "sha256": "1d21549eee4d107f1819a53639a26399b10207caf9b5c3fb78875bc58fab50ed",
         "digest": "sha256:f16a2909d85d26c07d553d4d5c43d2ef58e33baa3db4ee41f0468e1be3a85450"
       },
       "package": null
@@ -463,7 +463,7 @@
         "path": "declarations/published_catalogue-1.0.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2598,
-        "sha256": "14971700fc4e9d8eb8a54ab668fc6191189c7d66ab9599e34538fde3b7d33f84",
+        "sha256": "0afb7278d9b5418a4f3747b46ec2f8e54af9612989739f245ba4dde572250eb6",
         "digest": "sha256:e489cd674bfbf1ec3d220a5c01d3b89f988a5e95e64bdd564f135088c12d9478"
       },
       "package": null
