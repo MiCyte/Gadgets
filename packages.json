@@ -1,7 +1,7 @@
 {
   "schema": "micyte.packages.manifest.v1",
   "publisher": "micyte.com",
-  "build": "gadgets-a3587d9442ceaed9",
+  "build": "gadgets-07779236037cc3c6",
   "micyte_version": "0.6.0",
   "packages": [
     {
@@ -708,7 +708,7 @@
     },
     {
       "package_id": "quiar",
-      "version": "2.9.1",
+      "version": "2.10.0",
       "label": "CRM",
       "summary": "See the week, book work, and keep the people you book it for — the list, their addresses and a map of them. Nothing in it is trade-specific: a job's kind is a node the instance mints for itself.",
       "source": "local",
@@ -805,11 +805,6 @@
         },
         {
           "document_kind": "contact",
-          "action": "request_contact_verification",
-          "sandbox_id": ""
-        },
-        {
-          "document_kind": "contact",
           "action": "set_tags",
           "sandbox_id": ""
         }
@@ -837,7 +832,7 @@
       "port_fills": [],
       "publishable": true,
       "descends_from": "",
-      "digest": "sha256:1032e936c8e2d2d58a8b2eac44f224a032fcd7f44902662dd3b1d4498d512e7f"
+      "digest": "sha256:578caf560937297c68f7b7dfcb4203d68fd3aeb56237258fa007b2bf02b0a0aa"
     }
   ]
 }
