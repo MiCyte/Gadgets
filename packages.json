@@ -593,9 +593,9 @@
     },
     {
       "package_id": "pim",
-      "version": "0.5.2",
+      "version": "0.5.3",
       "label": "PIM",
-      "summary": "The client's own record of their provider-service relationship, held as datum documents in an isolated sandbox and fed through the ports their own service key permits. Home says what the client pays and what their site and records occupy against the plan; Authoring and Design are their site and the writing published to it; Analytics, Email, Files, Payment and Domain each light when the seam that feeds them is bound and say why when it is not; Donations is the book of gifts given through their own site, drawn when the instance keeps one.",
+      "summary": "The client's own record of their provider-service relationship, held as datum documents in an isolated sandbox and fed through the ports their own service key permits. Four tabs: Home says what the client pays and what their site and records occupy against the plan; Website holds Design and Authoring (their site and the writing published to it), Files, Analytics and Domain; Email is their addresses; Payment holds what their site takes and Donations, the book of gifts given through it, drawn when the instance keeps one. Each lights when the seam that feeds it is bound and says why when it is not.",
       "source": "local",
       "tools": [
         "pim_overview",
