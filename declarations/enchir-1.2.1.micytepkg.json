@@ -4,11 +4,11 @@
   "how_to_verify": "`digest` is sha256 over this declaration canonically serialized, excluding version, label, summary, icon and publishable \u2014 the same value micyte.tools._packages_manifest.declaration_digest computes, which is what an instance compares when it pulls the same declaration over GET /__mss/public/packages. A declaration whose digest does not match the one your instance computes is not the declaration this build published.",
   "publisher": "micyte.com",
   "micyte_version": "0.6.0",
-  "generated_at": "2026-12-06T20:38:24Z",
-  "digest": "sha256:179181be9dd35b64cd77b874ac3e92f9fc1902c2085e97555018bb3fdd3f976f",
+  "generated_at": "2026-12-10T22:55:50Z",
+  "digest": "sha256:c575f3948ee835a1bc80780949ca5d2c27eb045c58a28add5067b111f91e717f",
   "package": {
     "package_id": "enchir",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "label": "Enchir",
     "summary": "The projects, commissions and pieces of work an instance keeps, grouped by what they are \u2014 and, when a website is connected, the profiles that site offers them up through: which photograph stands for each, the order of the rest, and the short and long description.",
     "source": "local",
@@ -29,7 +29,7 @@
     "port_declarations": [
       {
         "port_id": "site_hosting",
-        "why": "the client's own site: which profiles it allocates, the one edit that arranges and describes a project on it, and the upload that adds a photograph to one. Reading is `page.list` \u2014 the same disclosure PIM's Design tab makes \u2014 the edit is fenced to the profile's own gallery, and the upload to the site's own pool",
+        "why": "the client's own site: which profiles it allocates, the one edit that arranges and describes a project on it, and the upload that adds a photograph to one. Reading is `page.list` \u2014 the same disclosure Client Portal's Design tab makes \u2014 the edit is fenced to the profile's own gallery, and the upload to the site's own pool",
         "writes": [],
         "calls": [],
         "operations": [
@@ -44,6 +44,6 @@
     "port_fills": [],
     "publishable": true,
     "descends_from": "",
-    "digest": "sha256:179181be9dd35b64cd77b874ac3e92f9fc1902c2085e97555018bb3fdd3f976f"
+    "digest": "sha256:c575f3948ee835a1bc80780949ca5d2c27eb045c58a28add5067b111f91e717f"
   }
 }

@@ -4,11 +4,11 @@
   "how_to_verify": "`digest` is sha256 over this declaration canonically serialized, excluding version, label, summary, icon and publishable \u2014 the same value micyte.tools._packages_manifest.declaration_digest computes, which is what an instance compares when it pulls the same declaration over GET /__mss/public/packages. A declaration whose digest does not match the one your instance computes is not the declaration this build published.",
   "publisher": "micyte.com",
   "micyte_version": "0.6.0",
-  "generated_at": "2026-12-06T20:38:24Z",
-  "digest": "sha256:f16a2909d85d26c07d553d4d5c43d2ef58e33baa3db4ee41f0468e1be3a85450",
+  "generated_at": "2026-12-10T22:55:50Z",
+  "digest": "sha256:7241121d675a9bbceb49ff5cec2f1d9374f5013516ea72b1bec4e2d9bc62dbcd",
   "package": {
     "package_id": "fnd_service",
-    "version": "1.8.0",
+    "version": "1.8.1",
     "label": "FND Service",
     "summary": "Connect this instance to what FND already runs for it: the mail \u2014 read what arrived, administer the addresses on its domains, answer from one of them, or hand a message to a person \u2014 and the served site, where pages can be read and edited, writing published, sent to the people who subscribed, or taken down, assets uploaded, and the month's traffic counted. FND holds the accounts; this instance holds no credential.",
     "source": "local",
@@ -43,11 +43,11 @@
           },
           {
             "operation": "alias.list",
-            "why": "See which addresses exist on this client's domains, where each hands its mail on to, and how far each has got through send-as confirmation. Discloses the shape of somebody's mail and none of its contents. Withhold it and PIM's Email tab has nothing to draw."
+            "why": "See which addresses exist on this client's domains, where each hands its mail on to, and how far each has got through send-as confirmation. Discloses the shape of somebody's mail and none of its contents. Withhold it and Client Portal's Email tab has nothing to draw."
           },
           {
             "operation": "alias.create",
-            "why": "Bring a new address into existence on a domain this client owns. Withhold it and minting addresses stays the operator's job, which is where it was before PIM."
+            "why": "Bring a new address into existence on a domain this client owns. Withhold it and minting addresses stays the operator's job, which is where it was before Client Portal."
           },
           {
             "operation": "alias.remove",
@@ -123,7 +123,7 @@
           },
           {
             "operation": "contact.set_subscription",
-            "why": "Put one reader on this site's newsletter list, or take one off, by hand \u2014 through the newsletter runtime's one subscription writer, so a toggle from PIM and a click on an unsubscribe link leave the same shape. Refuses an address the roster does not hold: a toggle is not a signup."
+            "why": "Put one reader on this site's newsletter list, or take one off, by hand \u2014 through the newsletter runtime's one subscription writer, so a toggle from Client Portal and a click on an unsubscribe link leave the same shape. Refuses an address the roster does not hold: a toggle is not a signup."
           },
           {
             "operation": "project.export",
@@ -134,6 +134,6 @@
     ],
     "publishable": true,
     "descends_from": "",
-    "digest": "sha256:f16a2909d85d26c07d553d4d5c43d2ef58e33baa3db4ee41f0468e1be3a85450"
+    "digest": "sha256:7241121d675a9bbceb49ff5cec2f1d9374f5013516ea72b1bec4e2d9bc62dbcd"
   }
 }

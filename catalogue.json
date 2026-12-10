@@ -9,8 +9,8 @@
     {
       "id": "brevat",
       "kind": "app",
-      "label": "Brevat",
-      "version": "1.3.0",
+      "label": "ERP",
+      "version": "1.3.1",
       "summary": "Products, supply, sales and the standing offer, for an instance that sells goods. The commerce seam is DECLARED here and bound — and granted — by the operator on Ports, never by installing.",
       "icon": "brevat",
       "micyte_version": "0.6.0",
@@ -57,10 +57,10 @@
         ]
       },
       "declaration": {
-        "path": "declarations/brevat-1.3.0.micytepkg.json",
+        "path": "declarations/brevat-1.3.1.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
-        "bytes": 5037,
-        "sha256": "ea9ab6016549055ed1c87c87e523d822d14ccdeea8a16b706199d8de3f621812",
+        "bytes": 5034,
+        "sha256": "580e0100ec625e3247ed5b2bc0dc267f9712d1091b508f8b627a7203617d3fcd",
         "digest": "sha256:5c3be99bdb9fb8b26f0e15632c7dbdec636ef2786f8b1ce41460e6a56fa7af26"
       },
       "package": null
@@ -69,7 +69,7 @@
       "id": "enchir",
       "kind": "app",
       "label": "Enchir",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "summary": "The projects, commissions and pieces of work an instance keeps, grouped by what they are — and, when a website is connected, the profiles that site offers them up through: which photograph stands for each, the order of the rest, and the short and long description.",
       "icon": "enchir",
       "micyte_version": "0.6.0",
@@ -96,20 +96,20 @@
         "services": []
       },
       "declaration": {
-        "path": "declarations/enchir-1.2.0.micytepkg.json",
+        "path": "declarations/enchir-1.2.1.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
-        "bytes": 2591,
-        "sha256": "a1e86b92359aa96b4742fecd96adfd7f604b5a3fde795c3811d139bbb99383ae",
-        "digest": "sha256:179181be9dd35b64cd77b874ac3e92f9fc1902c2085e97555018bb3fdd3f976f"
+        "bytes": 2601,
+        "sha256": "82e64572f7d7d26669fe1208945816b402a6150082d85c219261a97a8025acf9",
+        "digest": "sha256:c575f3948ee835a1bc80780949ca5d2c27eb045c58a28add5067b111f91e717f"
       },
       "package": null
     },
     {
       "id": "director",
       "kind": "app",
-      "label": "Director",
-      "version": "1.0.4",
-      "summary": "The instances this host established, each one's profile in the registry, a way to establish another, and the entity table. For an instance that hosts others; it holds the registrar's legal-entity document.",
+      "label": "Channel Admin",
+      "version": "1.0.5",
+      "summary": "One application over each sandbox a host administers, chosen at its top: the instances it established and each one's profile, a way to establish another, the registrar's entity table, and any channel the host keeps. For an instance that hosts others; it holds the registrar's legal-entity document.",
       "icon": "director",
       "micyte_version": "0.6.0",
       "tools": [
@@ -140,10 +140,10 @@
         "services": []
       },
       "declaration": {
-        "path": "declarations/director-1.0.4.micytepkg.json",
+        "path": "declarations/director-1.0.5.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
-        "bytes": 2689,
-        "sha256": "7d0396410e16932f576297b98b2e72a440301c157acc5c57d7ad7b34aa87792c",
+        "bytes": 2787,
+        "sha256": "17b8301a2d6a6294fe94bddfe64eac4e69aee24259a41b3dc043baa54a6f0b92",
         "digest": "sha256:e7d9b956fe841dc4093cd0b9dba9d222378a32481aeb2cf281e05c713005f41b"
       },
       "package": null
@@ -192,7 +192,7 @@
         "path": "declarations/oveure-1.3.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 6135,
-        "sha256": "eb8abcaa2ddbfd96c6c39a4de2c13118f8bafafb0149c9d2d3f22500e05fedef",
+        "sha256": "4595383be15a2bc4d8a9d4ffe71321567e9035352308fd55d6441304c946540d",
         "digest": "sha256:1b0958316b89300d2192c2167af23ed55a21ee436695fb19cdb29584f488ec81"
       },
       "package": null
@@ -234,7 +234,7 @@
         "path": "declarations/almanac-1.1.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2320,
-        "sha256": "2dbf49af7b26ec3c76b187568b8dc2d4eaa9f61641f82ab46b9bf62cb1e4d9e0",
+        "sha256": "4bb1e4fbf9f3c1aae56259920d4bb386ed74962ba0d02503d097de26a6d688d5",
         "digest": "sha256:3aaf18812a345fa0ee002235edc8bd2953635f9a04b6f26f9b03d629489a55c0"
       },
       "package": null
@@ -242,8 +242,8 @@
     {
       "id": "pim",
       "kind": "app",
-      "label": "PIM",
-      "version": "0.5.3",
+      "label": "Client Portal",
+      "version": "0.5.4",
       "summary": "The client's own record of their provider-service relationship, held as datum documents in an isolated sandbox and fed through the ports their own service key permits. Four tabs: Home says what the client pays and what their site and records occupy against the plan; Website holds Design and Authoring (their site and the writing published to it), Files, Analytics and Domain; Email is their addresses; Payment holds what their site takes and Donations, the book of gifts given through it, drawn when the instance keeps one. Each lights when the seam that feeds it is bound and says why when it is not.",
       "icon": "pim",
       "micyte_version": "0.6.0",
@@ -278,11 +278,11 @@
         "services": []
       },
       "declaration": {
-        "path": "declarations/pim-0.5.3.micytepkg.json",
+        "path": "declarations/pim-0.5.4.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
-        "bytes": 4521,
-        "sha256": "7f98616dbd18b7f140a7d5a31f508307a6bb7a527b0ac460d67fe3606cd457ed",
-        "digest": "sha256:70b37b6ccc9efd91e4202cb466c54268a918fa0379b0216a2ad61dad5b6fa765"
+        "bytes": 4541,
+        "sha256": "6cf10e2f1b51dcd7f63ecdf8c3a6f8c1ac947ea3ce0bba7fb5e41f5c7b2624e8",
+        "digest": "sha256:9ef8591802b9a81837c1393835c19cac9685de6fa11006b80edd1709ac5231ed"
       },
       "package": null
     },
@@ -345,7 +345,7 @@
         "path": "declarations/quiar-2.10.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 5220,
-        "sha256": "12d84d4749923dc110ccf2821fafad25a48aca731ec504fb3a5e92a8be8fe54a",
+        "sha256": "e8b57b624e2d401a45274c4e56789e503f695628622945553d73d2fd835958eb",
         "digest": "sha256:578caf560937297c68f7b7dfcb4203d68fd3aeb56237258fa007b2bf02b0a0aa"
       },
       "package": null
@@ -384,7 +384,7 @@
         "path": "declarations/claude-1.0.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2377,
-        "sha256": "4cb0eff09f0ddca939626a496703256f1e58d979bea5e899cf5a2a4c17e6efa1",
+        "sha256": "eda79b8e3f7ba0b461dec94015d747889b3a3f4e95a03770e67d3af400250c7d",
         "digest": "sha256:ae5b2a30cc01a822305592fcc62fb973c24d46a52b3e2c3a35f44011e8db0e84"
       },
       "package": null
@@ -393,7 +393,7 @@
       "id": "fnd_service",
       "kind": "extension",
       "label": "FND Service",
-      "version": "1.8.0",
+      "version": "1.8.1",
       "summary": "Connect this instance to what FND already runs for it: the mail — read what arrived, administer the addresses on its domains, answer from one of them, or hand a message to a person — and the served site, where pages can be read and edited, writing published, sent to the people who subscribed, or taken down, assets uploaded, and the month's traffic counted. FND holds the accounts; this instance holds no credential.",
       "icon": "fnd_service",
       "micyte_version": "0.6.0",
@@ -421,11 +421,11 @@
         ]
       },
       "declaration": {
-        "path": "declarations/fnd_service-1.8.0.micytepkg.json",
+        "path": "declarations/fnd_service-1.8.1.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
-        "bytes": 9618,
-        "sha256": "8842d1255532a0b6dc1f9abc9839b9832699b990bda7c649a506aaf38eb428d0",
-        "digest": "sha256:f16a2909d85d26c07d553d4d5c43d2ef58e33baa3db4ee41f0468e1be3a85450"
+        "bytes": 9648,
+        "sha256": "e18c368254b0456a4693b756f1b564fc24c2d163d612253206501fcb34e879d0",
+        "digest": "sha256:7241121d675a9bbceb49ff5cec2f1d9374f5013516ea72b1bec4e2d9bc62dbcd"
       },
       "package": null
     },
@@ -463,7 +463,7 @@
         "path": "declarations/published_catalogue-1.0.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2598,
-        "sha256": "823910bc65d0a97e98c7b5e670b0542a181d9c7040ff0508d998e309d922f5cc",
+        "sha256": "6cc9629c9a79f398d83a1a3776da612185eb71177ea2f8b55200505cdd1a8890",
         "digest": "sha256:e489cd674bfbf1ec3d220a5c01d3b89f988a5e95e64bdd564f135088c12d9478"
       },
       "package": null

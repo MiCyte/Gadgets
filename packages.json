@@ -1,7 +1,7 @@
 {
   "schema": "micyte.packages.manifest.v1",
   "publisher": "micyte.com",
-  "build": "gadgets-07779236037cc3c6",
+  "build": "gadgets-8de0a88412162324",
   "micyte_version": "0.6.0",
   "packages": [
     {
@@ -41,8 +41,8 @@
     },
     {
       "package_id": "brevat",
-      "version": "1.3.0",
-      "label": "Brevat",
+      "version": "1.3.1",
+      "label": "ERP",
       "summary": "Products, supply, sales and the standing offer, for an instance that sells goods. The commerce seam is DECLARED here and bound — and granted — by the operator on Ports, never by installing.",
       "source": "local",
       "tools": [
@@ -196,9 +196,9 @@
     },
     {
       "package_id": "director",
-      "version": "1.0.4",
-      "label": "Director",
-      "summary": "The instances this host established, each one's profile in the registry, a way to establish another, and the entity table. For an instance that hosts others; it holds the registrar's legal-entity document.",
+      "version": "1.0.5",
+      "label": "Channel Admin",
+      "summary": "One application over each sandbox a host administers, chosen at its top: the instances it established and each one's profile, a way to establish another, the registrar's entity table, and any channel the host keeps. For an instance that hosts others; it holds the registrar's legal-entity document.",
       "source": "local",
       "tools": [
         "director",
@@ -249,7 +249,7 @@
     },
     {
       "package_id": "enchir",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "label": "Enchir",
       "summary": "The projects, commissions and pieces of work an instance keeps, grouped by what they are — and, when a website is connected, the profiles that site offers them up through: which photograph stands for each, the order of the rest, and the short and long description.",
       "source": "local",
@@ -270,7 +270,7 @@
       "port_declarations": [
         {
           "port_id": "site_hosting",
-          "why": "the client's own site: which profiles it allocates, the one edit that arranges and describes a project on it, and the upload that adds a photograph to one. Reading is `page.list` — the same disclosure PIM's Design tab makes — the edit is fenced to the profile's own gallery, and the upload to the site's own pool",
+          "why": "the client's own site: which profiles it allocates, the one edit that arranges and describes a project on it, and the upload that adds a photograph to one. Reading is `page.list` — the same disclosure Client Portal's Design tab makes — the edit is fenced to the profile's own gallery, and the upload to the site's own pool",
           "writes": [],
           "calls": [],
           "operations": [
@@ -285,11 +285,11 @@
       "port_fills": [],
       "publishable": true,
       "descends_from": "",
-      "digest": "sha256:179181be9dd35b64cd77b874ac3e92f9fc1902c2085e97555018bb3fdd3f976f"
+      "digest": "sha256:c575f3948ee835a1bc80780949ca5d2c27eb045c58a28add5067b111f91e717f"
     },
     {
       "package_id": "fnd_service",
-      "version": "1.8.0",
+      "version": "1.8.1",
       "label": "FND Service",
       "summary": "Connect this instance to what FND already runs for it: the mail — read what arrived, administer the addresses on its domains, answer from one of them, or hand a message to a person — and the served site, where pages can be read and edited, writing published, sent to the people who subscribed, or taken down, assets uploaded, and the month's traffic counted. FND holds the accounts; this instance holds no credential.",
       "source": "local",
@@ -324,11 +324,11 @@
             },
             {
               "operation": "alias.list",
-              "why": "See which addresses exist on this client's domains, where each hands its mail on to, and how far each has got through send-as confirmation. Discloses the shape of somebody's mail and none of its contents. Withhold it and PIM's Email tab has nothing to draw."
+              "why": "See which addresses exist on this client's domains, where each hands its mail on to, and how far each has got through send-as confirmation. Discloses the shape of somebody's mail and none of its contents. Withhold it and Client Portal's Email tab has nothing to draw."
             },
             {
               "operation": "alias.create",
-              "why": "Bring a new address into existence on a domain this client owns. Withhold it and minting addresses stays the operator's job, which is where it was before PIM."
+              "why": "Bring a new address into existence on a domain this client owns. Withhold it and minting addresses stays the operator's job, which is where it was before Client Portal."
             },
             {
               "operation": "alias.remove",
@@ -404,7 +404,7 @@
             },
             {
               "operation": "contact.set_subscription",
-              "why": "Put one reader on this site's newsletter list, or take one off, by hand — through the newsletter runtime's one subscription writer, so a toggle from PIM and a click on an unsubscribe link leave the same shape. Refuses an address the roster does not hold: a toggle is not a signup."
+              "why": "Put one reader on this site's newsletter list, or take one off, by hand — through the newsletter runtime's one subscription writer, so a toggle from Client Portal and a click on an unsubscribe link leave the same shape. Refuses an address the roster does not hold: a toggle is not a signup."
             },
             {
               "operation": "project.export",
@@ -415,7 +415,7 @@
       ],
       "publishable": true,
       "descends_from": "",
-      "digest": "sha256:f16a2909d85d26c07d553d4d5c43d2ef58e33baa3db4ee41f0468e1be3a85450"
+      "digest": "sha256:7241121d675a9bbceb49ff5cec2f1d9374f5013516ea72b1bec4e2d9bc62dbcd"
     },
     {
       "package_id": "oveure",
@@ -593,8 +593,8 @@
     },
     {
       "package_id": "pim",
-      "version": "0.5.3",
-      "label": "PIM",
+      "version": "0.5.4",
+      "label": "Client Portal",
       "summary": "The client's own record of their provider-service relationship, held as datum documents in an isolated sandbox and fed through the ports their own service key permits. Four tabs: Home says what the client pays and what their site and records occupy against the plan; Website holds Design and Authoring (their site and the writing published to it), Files, Analytics and Domain; Email is their addresses; Payment holds what their site takes and Donations, the book of gifts given through it, drawn when the instance keeps one. Each lights when the seam that feeds it is bound and says why when it is not.",
       "source": "local",
       "tools": [
@@ -613,7 +613,7 @@
       "hub_tool": "pim_overview",
       "app_sandbox": {
         "namespace": "",
-        "why": "a PIM sandbox's anchor is copied verbatim from the instance's own core anchor, so its namespace is INHERITED and resolved at install — never stated as a token that could disagree with the copy",
+        "why": "a Client Portal sandbox's anchor is copied verbatim from the instance's own core anchor, so its namespace is INHERITED and resolved at install — never stated as a token that could disagree with the copy",
         "documents": [
           {
             "name": "contacts",
@@ -666,7 +666,7 @@
       "port_fills": [],
       "publishable": true,
       "descends_from": "",
-      "digest": "sha256:70b37b6ccc9efd91e4202cb466c54268a918fa0379b0216a2ad61dad5b6fa765"
+      "digest": "sha256:9ef8591802b9a81837c1393835c19cac9685de6fa11006b80edd1709ac5231ed"
     },
     {
       "package_id": "published_catalogue",
