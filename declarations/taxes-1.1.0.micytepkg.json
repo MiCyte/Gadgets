@@ -4,17 +4,18 @@
   "how_to_verify": "`digest` is sha256 over this declaration canonically serialized, excluding version, label, summary, icon and publishable \u2014 the same value micyte.tools._packages_manifest.declaration_digest computes, which is what an instance compares when it pulls the same declaration over GET /__mss/public/packages. A declaration whose digest does not match the one your instance computes is not the declaration this build published.",
   "publisher": "micyte.com",
   "micyte_version": "0.6.0",
-  "generated_at": "2026-12-16T01:23:58Z",
-  "digest": "sha256:a0cef352305e896579bf2c13c362fec25ddd5a3b9ff1516a64b5caeb1c58cf88",
+  "generated_at": "2026-12-16T04:12:04Z",
+  "digest": "sha256:68fdac06dd2990ce9a5cc7923045e2d35a60b88cb65de0076edabadad223d40e",
   "package": {
     "package_id": "taxes",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "label": "Taxes",
-    "summary": "Write down what you earned, spent, drove and paid, one entry at a time, with a photo or a PDF of the receipt kept beside each. Yourself and a business you run as yourself sit in one ledger, read side by side. A worksheet: it adds up what you wrote, and it is not tax advice.",
+    "summary": "Write down what you earned, spent, drove and paid, one entry at a time, with a photo or a PDF of the receipt kept beside each. Yourself and a business you run as yourself sit in one ledger, and Compile adds the year up with them side by side: each business's profit, self-employment tax, income tax, and what to have paid by each date, every rate named with where it was read. A worksheet, not tax advice.",
     "source": "local",
     "tools": [
       "taxes",
-      "tax_ledger"
+      "tax_ledger",
+      "tax_compile"
     ],
     "requires": {
       "sources": [],
@@ -60,6 +61,6 @@
     "port_fills": [],
     "publishable": true,
     "descends_from": "oveure",
-    "digest": "sha256:a0cef352305e896579bf2c13c362fec25ddd5a3b9ff1516a64b5caeb1c58cf88"
+    "digest": "sha256:68fdac06dd2990ce9a5cc7923045e2d35a60b88cb65de0076edabadad223d40e"
   }
 }

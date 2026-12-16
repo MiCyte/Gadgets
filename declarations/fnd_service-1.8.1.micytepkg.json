@@ -4,7 +4,7 @@
   "how_to_verify": "`digest` is sha256 over this declaration canonically serialized, excluding version, label, summary, icon and publishable \u2014 the same value micyte.tools._packages_manifest.declaration_digest computes, which is what an instance compares when it pulls the same declaration over GET /__mss/public/packages. A declaration whose digest does not match the one your instance computes is not the declaration this build published.",
   "publisher": "micyte.com",
   "micyte_version": "0.6.0",
-  "generated_at": "2026-12-16T01:23:58Z",
+  "generated_at": "2026-12-16T04:12:04Z",
   "digest": "sha256:7241121d675a9bbceb49ff5cec2f1d9374f5013516ea72b1bec4e2d9bc62dbcd",
   "package": {
     "package_id": "fnd_service",

@@ -60,7 +60,7 @@
         "path": "declarations/brevat-1.3.1.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 5034,
-        "sha256": "a3d614295f2369496ec7dc660b3660755b96b0537eef7d70c316c604acd38555",
+        "sha256": "d3fa240d511c6bfc793aba947c3433fd0d0c35dbc63018b88e968f453dead8e7",
         "digest": "sha256:5c3be99bdb9fb8b26f0e15632c7dbdec636ef2786f8b1ce41460e6a56fa7af26"
       },
       "package": null
@@ -99,7 +99,7 @@
         "path": "declarations/enchir-1.2.1.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2601,
-        "sha256": "51c9b3dc9c331a6de6ab5570f0eb216961f205a897987988b6e123f489354c84",
+        "sha256": "84b7c62f1a6580e7a6b71711d38067fbf063f8e1d31db654bb910380abca35d4",
         "digest": "sha256:c575f3948ee835a1bc80780949ca5d2c27eb045c58a28add5067b111f91e717f"
       },
       "package": null
@@ -143,7 +143,7 @@
         "path": "declarations/director-1.0.5.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2787,
-        "sha256": "7daac43a68616c4250593d1145a667e477fd11e09e08f9522b518bae6149166f",
+        "sha256": "83fcdd3762c56bda9596334ebc8b7a53329e4a1b72b99ea04e04709bc3c463bf",
         "digest": "sha256:e7d9b956fe841dc4093cd0b9dba9d222378a32481aeb2cf281e05c713005f41b"
       },
       "package": null
@@ -192,7 +192,7 @@
         "path": "declarations/oveure-1.3.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 6135,
-        "sha256": "de39893d1913350388a8732c68aac32beb221c05d3b276255ac6ef5d04523471",
+        "sha256": "87bfbfdb08d3531c7eea04409d80642a6d17a25e32a4389ec6e83d602512213f",
         "digest": "sha256:1b0958316b89300d2192c2167af23ed55a21ee436695fb19cdb29584f488ec81"
       },
       "package": null
@@ -234,7 +234,7 @@
         "path": "declarations/almanac-1.1.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2320,
-        "sha256": "1ba0c1833497625d39e3c072c4e5f2f23140fec38cb889567be1fc5ad8f0bf8e",
+        "sha256": "910eb0145a13b181cdbd74edda10ae3b2207f1a08140c47a4c86cf27cb4c12d7",
         "digest": "sha256:3aaf18812a345fa0ee002235edc8bd2953635f9a04b6f26f9b03d629489a55c0"
       },
       "package": null
@@ -243,13 +243,14 @@
       "id": "taxes",
       "kind": "app",
       "label": "Taxes",
-      "version": "1.0.0",
-      "summary": "Write down what you earned, spent, drove and paid, one entry at a time, with a photo or a PDF of the receipt kept beside each. Yourself and a business you run as yourself sit in one ledger, read side by side. A worksheet: it adds up what you wrote, and it is not tax advice.",
+      "version": "1.1.0",
+      "summary": "Write down what you earned, spent, drove and paid, one entry at a time, with a photo or a PDF of the receipt kept beside each. Yourself and a business you run as yourself sit in one ledger, and Compile adds the year up with them side by side: each business's profit, self-employment tax, income tax, and what to have paid by each date, every rate named with where it was read. A worksheet, not tax advice.",
       "icon": "taxes",
       "micyte_version": "0.6.0",
       "tools": [
         "taxes",
-        "tax_ledger"
+        "tax_ledger",
+        "tax_compile"
       ],
       "hub_tool": "taxes",
       "descends_from": "oveure",
@@ -275,11 +276,11 @@
         "services": []
       },
       "declaration": {
-        "path": "declarations/taxes-1.0.0.micytepkg.json",
+        "path": "declarations/taxes-1.1.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
-        "bytes": 3137,
-        "sha256": "e919181889b8b6e903b5c36cdfd8a16062d8e08c9793eaeeef49a20ae6592d9d",
-        "digest": "sha256:a0cef352305e896579bf2c13c362fec25ddd5a3b9ff1516a64b5caeb1c58cf88"
+        "bytes": 3289,
+        "sha256": "1f594f7edd3d8706a8e878c059c7a1ba87991071f157e3cd0d6073b3fce87833",
+        "digest": "sha256:68fdac06dd2990ce9a5cc7923045e2d35a60b88cb65de0076edabadad223d40e"
       },
       "package": null
     },
@@ -325,7 +326,7 @@
         "path": "declarations/pim-0.5.4.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 4541,
-        "sha256": "5a24adbdd94bb81a9317c581ff469eea4b27d38afcf08964ba3b585ac59a0a86",
+        "sha256": "e0d6976d4498225a526bf7de4eb3a9f1804652d4e7f30ab235f3613640629c5f",
         "digest": "sha256:9ef8591802b9a81837c1393835c19cac9685de6fa11006b80edd1709ac5231ed"
       },
       "package": null
@@ -389,7 +390,7 @@
         "path": "declarations/quiar-2.10.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 5220,
-        "sha256": "6a58f00a518e9844b483f7d7aad62dd056dc016d008fa94d0a205fa680ec97a4",
+        "sha256": "97ad17cb51c9efa1c75b96e98d35f7487f6bb3aedd58bcda98144868e6ff522a",
         "digest": "sha256:578caf560937297c68f7b7dfcb4203d68fd3aeb56237258fa007b2bf02b0a0aa"
       },
       "package": null
@@ -428,7 +429,7 @@
         "path": "declarations/claude-1.0.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2377,
-        "sha256": "3e725d5a164acc5b61efb7f2b493cdc4c4ed6768291bed7ad0f94830bbf16c72",
+        "sha256": "973ad163af9bb3073ede3b505c320411c9882776d8583702bcc9ac200f0bc125",
         "digest": "sha256:ae5b2a30cc01a822305592fcc62fb973c24d46a52b3e2c3a35f44011e8db0e84"
       },
       "package": null
@@ -468,7 +469,7 @@
         "path": "declarations/fnd_service-1.8.1.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 9648,
-        "sha256": "a3dbc4304414fee76124280c5ae0089ae3a58d4cdc5e46d4a266a43369bee965",
+        "sha256": "94f141d36a04b3f1ac903f4d2a909545befc94769849cde0bfe4ff5bbf3f18fc",
         "digest": "sha256:7241121d675a9bbceb49ff5cec2f1d9374f5013516ea72b1bec4e2d9bc62dbcd"
       },
       "package": null
@@ -507,7 +508,7 @@
         "path": "declarations/published_catalogue-1.0.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2598,
-        "sha256": "38a636f12a02b9b2f80198ff9d7ef1db08be268fb8966cf2db88335a6882b79c",
+        "sha256": "a5f5a06935ae91f203ff9d198dc12505d6234b7325ecc296f3b535f259346460",
         "digest": "sha256:e489cd674bfbf1ec3d220a5c01d3b89f988a5e95e64bdd564f135088c12d9478"
       },
       "package": null

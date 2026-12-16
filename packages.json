@@ -1,7 +1,7 @@
 {
   "schema": "micyte.packages.manifest.v1",
   "publisher": "micyte.com",
-  "build": "gadgets-cc2d70727dbc53b4",
+  "build": "gadgets-fa5fadec260f6473",
   "micyte_version": "0.6.0",
   "packages": [
     {
@@ -836,13 +836,14 @@
     },
     {
       "package_id": "taxes",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "label": "Taxes",
-      "summary": "Write down what you earned, spent, drove and paid, one entry at a time, with a photo or a PDF of the receipt kept beside each. Yourself and a business you run as yourself sit in one ledger, read side by side. A worksheet: it adds up what you wrote, and it is not tax advice.",
+      "summary": "Write down what you earned, spent, drove and paid, one entry at a time, with a photo or a PDF of the receipt kept beside each. Yourself and a business you run as yourself sit in one ledger, and Compile adds the year up with them side by side: each business's profit, self-employment tax, income tax, and what to have paid by each date, every rate named with where it was read. A worksheet, not tax advice.",
       "source": "local",
       "tools": [
         "taxes",
-        "tax_ledger"
+        "tax_ledger",
+        "tax_compile"
       ],
       "requires": {
         "sources": [],
@@ -888,7 +889,7 @@
       "port_fills": [],
       "publishable": true,
       "descends_from": "oveure",
-      "digest": "sha256:a0cef352305e896579bf2c13c362fec25ddd5a3b9ff1516a64b5caeb1c58cf88"
+      "digest": "sha256:68fdac06dd2990ce9a5cc7923045e2d35a60b88cb65de0076edabadad223d40e"
     }
   ]
 }
