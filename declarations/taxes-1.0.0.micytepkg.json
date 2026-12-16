@@ -1,0 +1,65 @@
+{
+  "schema": "micyte.gadget.declaration.v1",
+  "what_this_is": "This file ENABLES tools; it never adds code. Every tool named here is already in the MiCyte package your instance runs \u2014 installing from this declaration shows those tools and creates the blank documents they need. It cannot introduce a tool your build does not have, and it grants nothing: showing a tool is not permitting it, and what a tool may write is decided by your instance's own grants, which deny by default.",
+  "how_to_verify": "`digest` is sha256 over this declaration canonically serialized, excluding version, label, summary, icon and publishable \u2014 the same value micyte.tools._packages_manifest.declaration_digest computes, which is what an instance compares when it pulls the same declaration over GET /__mss/public/packages. A declaration whose digest does not match the one your instance computes is not the declaration this build published.",
+  "publisher": "micyte.com",
+  "micyte_version": "0.6.0",
+  "generated_at": "2026-12-16T01:23:58Z",
+  "digest": "sha256:a0cef352305e896579bf2c13c362fec25ddd5a3b9ff1516a64b5caeb1c58cf88",
+  "package": {
+    "package_id": "taxes",
+    "version": "1.0.0",
+    "label": "Taxes",
+    "summary": "Write down what you earned, spent, drove and paid, one entry at a time, with a photo or a PDF of the receipt kept beside each. Yourself and a business you run as yourself sit in one ledger, read side by side. A worksheet: it adds up what you wrote, and it is not tax advice.",
+    "source": "local",
+    "tools": [
+      "taxes",
+      "tax_ledger"
+    ],
+    "requires": {
+      "sources": [],
+      "documents": [
+        {
+          "name": "lcl_domain",
+          "archetype": "local_domain_log",
+          "why": "the tree a ledger's profiles and lines are nodes of",
+          "archetype_hash": "4e408fb840bf74ddd25e53e877f28219a6cf13108a3595d8827080341e141ca1"
+        },
+        {
+          "name": "tax_ledger",
+          "archetype": "tax_entry",
+          "why": "the ledger every entry is a row of, and a year is added up from",
+          "archetype_hash": "67b70d0cd0c86c2b15736b11cd58ecd2ac042afc3848de41ab94901cf1d987ad"
+        }
+      ],
+      "documents_any": [],
+      "fields": [],
+      "archetypes": []
+    },
+    "writes": [
+      {
+        "document_kind": "tax_ledger",
+        "action": "record_tax_entry",
+        "sandbox_id": ""
+      },
+      {
+        "document_kind": "tax_ledger",
+        "action": "begin_tax_ledger",
+        "sandbox_id": ""
+      }
+    ],
+    "icon": "taxes",
+    "hub_tool": "taxes",
+    "app_sandbox": {
+      "namespace": "",
+      "why": "A tax ledger and its receipts are private paper, kept on a sandbox of their own so nothing that reads the instance's shared sandbox reads them. Its anchor is copied from the instance's core anchor, so its namespace is inherited and resolved at install.",
+      "documents": []
+    },
+    "port_declarations": [],
+    "scoped_features": [],
+    "port_fills": [],
+    "publishable": true,
+    "descends_from": "oveure",
+    "digest": "sha256:a0cef352305e896579bf2c13c362fec25ddd5a3b9ff1516a64b5caeb1c58cf88"
+  }
+}
