@@ -2,7 +2,7 @@
   "schema": "micyte.packages.manifest.v1",
   "publisher": "micyte.com",
   "build": "gadgets-fa5fadec260f6473",
-  "micyte_version": "0.6.0",
+  "micyte_version": "0.7.0",
   "packages": [
     {
       "package_id": "almanac",
