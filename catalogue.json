@@ -2,7 +2,7 @@
   "schema": "micyte.gadgets.catalogue.v1",
   "repository": "https://github.com/MiCyte/Gadgets",
   "micyte": {
-    "version": "0.7.2",
+    "version": "0.8.0",
     "source": "https://github.com/MiCyte/MiCyte"
   },
   "gadgets": [
@@ -13,7 +13,7 @@
       "version": "1.3.1",
       "summary": "Products, supply, sales and the standing offer, for an instance that sells goods. The commerce seam is DECLARED here and bound — and granted — by the operator on Ports, never by installing.",
       "icon": "brevat",
-      "micyte_version": "0.7.2",
+      "micyte_version": "0.8.0",
       "tools": [
         "brevat",
         "product_catalog",
@@ -60,7 +60,7 @@
         "path": "declarations/brevat-1.3.1.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 5034,
-        "sha256": "b928dd5b7dc4cdbc96d4cf0f6d02602443dd3ffa208b353ecc0ce1f1efbaaaa9",
+        "sha256": "56bf46b25fc70846e873de332e8fec4629b2fbcbccabf199c8a875c12f809ee2",
         "digest": "sha256:5c3be99bdb9fb8b26f0e15632c7dbdec636ef2786f8b1ce41460e6a56fa7af26"
       },
       "package": null
@@ -72,7 +72,7 @@
       "version": "1.2.1",
       "summary": "The projects, commissions and pieces of work an instance keeps, grouped by what they are — and, when a website is connected, the profiles that site offers them up through: which photograph stands for each, the order of the rest, and the short and long description.",
       "icon": "enchir",
-      "micyte_version": "0.7.2",
+      "micyte_version": "0.8.0",
       "tools": [
         "enchir"
       ],
@@ -99,7 +99,7 @@
         "path": "declarations/enchir-1.2.1.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2601,
-        "sha256": "1da73082fb7453c51a337d8975502e8566ab20a968d251702e7ae00715a1ed75",
+        "sha256": "a56801475b5e0e57e3e830e324b3347657a00c114ded7297519c81936e0ede1a",
         "digest": "sha256:c575f3948ee835a1bc80780949ca5d2c27eb045c58a28add5067b111f91e717f"
       },
       "package": null
@@ -111,7 +111,7 @@
       "version": "1.0.5",
       "summary": "One application over each sandbox a host administers, chosen at its top: the instances it established and each one's profile, a way to establish another, the registrar's entity table, and any channel the host keeps. For an instance that hosts others; it holds the registrar's legal-entity document.",
       "icon": "director",
-      "micyte_version": "0.7.2",
+      "micyte_version": "0.8.0",
       "tools": [
         "director",
         "profile_admin_edit",
@@ -143,7 +143,7 @@
         "path": "declarations/director-1.0.5.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2787,
-        "sha256": "705d95262371a900d15a22e06a6666396d8bdaa2f55375785203004ba8ee62f2",
+        "sha256": "b361403d61591f31e59900aa48da10e43e575392eb49ed0add2f313e5ebd8ec3",
         "digest": "sha256:e7d9b956fe841dc4093cd0b9dba9d222378a32481aeb2cf281e05c713005f41b"
       },
       "package": null
@@ -155,7 +155,7 @@
       "version": "1.3.0",
       "summary": "Notes, the domain sheet, and the instance's automation and AI seams. The AI providers are DECLARED here and bound — and granted — by the operator on Ports, never by installing.",
       "icon": "oveure",
-      "micyte_version": "0.7.2",
+      "micyte_version": "0.8.0",
       "tools": [
         "oveure",
         "lcl_editor"
@@ -192,7 +192,7 @@
         "path": "declarations/oveure-1.3.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 6135,
-        "sha256": "1498fbb4854abe55d6dce08cdcd4de1417e7e8179939a4efe15a2c9d3549761d",
+        "sha256": "2412cb38833c9425ee4e248c71d4203b95653887965f30068f2d16c0301aa85a",
         "digest": "sha256:1b0958316b89300d2192c2167af23ed55a21ee436695fb19cdb29584f488ec81"
       },
       "package": null
@@ -204,7 +204,7 @@
       "version": "1.1.0",
       "summary": "Your fields and plots as nodes of your own domain, planned on a map and a calendar; and every taxon the registry holds, searched, with its level, its lineage and the profile written for it. Farm and Plan appear where the sandbox holds a farm profile; Taxa appears everywhere.",
       "icon": "almanac",
-      "micyte_version": "0.7.2",
+      "micyte_version": "0.8.0",
       "tools": [
         "almanac",
         "taxonomy_browser"
@@ -234,7 +234,7 @@
         "path": "declarations/almanac-1.1.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2320,
-        "sha256": "58b1df8fc884a0433d3adf7b8d1652067667d94415285deef7a2660731ff12b2",
+        "sha256": "70da96bf68725c40c6c4e52509ed2af33b3adfcf8aae2f2183688968d19a336c",
         "digest": "sha256:3aaf18812a345fa0ee002235edc8bd2953635f9a04b6f26f9b03d629489a55c0"
       },
       "package": null
@@ -246,7 +246,7 @@
       "version": "1.1.0",
       "summary": "Write down what you earned, spent, drove and paid, one entry at a time, with a photo or a PDF of the receipt kept beside each. Yourself and a business you run as yourself sit in one ledger, and Compile adds the year up with them side by side: each business's profit, self-employment tax, income tax, and what to have paid by each date, every rate named with where it was read. A worksheet, not tax advice.",
       "icon": "taxes",
-      "micyte_version": "0.7.2",
+      "micyte_version": "0.8.0",
       "tools": [
         "taxes",
         "tax_ledger",
@@ -279,7 +279,7 @@
         "path": "declarations/taxes-1.1.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 3289,
-        "sha256": "61a480ba07865c20dd0e6ff8253f35f77de85f45880a9d968323f62cbb8ad55a",
+        "sha256": "64457a0c881b5afebd2ecb61c07c99859750bdadae52116ef5d02776f35af382",
         "digest": "sha256:68fdac06dd2990ce9a5cc7923045e2d35a60b88cb65de0076edabadad223d40e"
       },
       "package": null
@@ -291,7 +291,7 @@
       "version": "0.5.4",
       "summary": "The client's own record of their provider-service relationship, held as datum documents in an isolated sandbox and fed through the ports their own service key permits. Four tabs: Home says what the client pays and what their site and records occupy against the plan; Website holds Design and Authoring (their site and the writing published to it), Files, Analytics and Domain; Email is their addresses; Payment holds what their site takes and Donations, the book of gifts given through it, drawn when the instance keeps one. Each lights when the seam that feeds it is bound and says why when it is not.",
       "icon": "pim",
-      "micyte_version": "0.7.2",
+      "micyte_version": "0.8.0",
       "tools": [
         "pim_overview",
         "pim_design"
@@ -326,7 +326,7 @@
         "path": "declarations/pim-0.5.4.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 4541,
-        "sha256": "5ab3e0e5715ab9486f6720970fb84b11b05665d4167311ac3d6b1c05a8fa8c3a",
+        "sha256": "5dc0d8ce15b2588220348b1f86415ffdfd8a8fc05c9c3b9d0699850103c00e27",
         "digest": "sha256:9ef8591802b9a81837c1393835c19cac9685de6fa11006b80edd1709ac5231ed"
       },
       "package": null
@@ -338,7 +338,7 @@
       "version": "2.10.0",
       "summary": "See the week, book work, and keep the people you book it for — the list, their addresses and a map of them. Nothing in it is trade-specific: a job's kind is a node the instance mints for itself.",
       "icon": "quiar",
-      "micyte_version": "0.7.2",
+      "micyte_version": "0.8.0",
       "tools": [
         "quiar",
         "quiar_overview",
@@ -390,7 +390,7 @@
         "path": "declarations/quiar-2.10.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 5220,
-        "sha256": "9636981ba6c67d5ce438bc5b808aa05abfd5d61f9ac879b0afde3b086708d544",
+        "sha256": "95fd124aee4cf6c1ee769b79e74b52c6f67744a38acefe0f564d9eab6a8ac855",
         "digest": "sha256:578caf560937297c68f7b7dfcb4203d68fd3aeb56237258fa007b2bf02b0a0aa"
       },
       "package": null
@@ -402,7 +402,7 @@
       "version": "1.0.0",
       "summary": "Send text to Anthropic's models and read the reply. The key is yours and stays on this instance; what the call discloses is the text itself.",
       "icon": "claude",
-      "micyte_version": "0.7.2",
+      "micyte_version": "0.8.0",
       "tools": [],
       "hub_tool": "",
       "descends_from": "",
@@ -429,7 +429,7 @@
         "path": "declarations/claude-1.0.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2377,
-        "sha256": "f57f2f7c41099fb7eab622f32570ccd1cd38268b3afad4bd53da6c093bbf25b8",
+        "sha256": "2dea684638eb4e757cf8b99c1db6dfa2cc03503750750df929d13b62a744e3e5",
         "digest": "sha256:ae5b2a30cc01a822305592fcc62fb973c24d46a52b3e2c3a35f44011e8db0e84"
       },
       "package": null
@@ -441,7 +441,7 @@
       "version": "1.8.1",
       "summary": "Connect this instance to what FND already runs for it: the mail — read what arrived, administer the addresses on its domains, answer from one of them, or hand a message to a person — and the served site, where pages can be read and edited, writing published, sent to the people who subscribed, or taken down, assets uploaded, and the month's traffic counted. FND holds the accounts; this instance holds no credential.",
       "icon": "fnd_service",
-      "micyte_version": "0.7.2",
+      "micyte_version": "0.8.0",
       "tools": [],
       "hub_tool": "",
       "descends_from": "",
@@ -469,7 +469,7 @@
         "path": "declarations/fnd_service-1.8.1.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 9648,
-        "sha256": "ae7ac677c2fcf0d4e01c19b62b4474ebf6327926261986ee7c6474adfa4dc024",
+        "sha256": "c9aae03d889db2ade07650b6cd6857e33f58d4dc29c6f93b6b90b027b3a7afcd",
         "digest": "sha256:7241121d675a9bbceb49ff5cec2f1d9374f5013516ea72b1bec4e2d9bc62dbcd"
       },
       "package": null
@@ -481,7 +481,7 @@
       "version": "1.0.0",
       "summary": "Read the package catalogue a publisher serves — micyte.com's, or a repository's — instead of only what this build happens to ship. Pull-only: the instance asks, and nothing is ever pushed to it.",
       "icon": "marketplace",
-      "micyte_version": "0.7.2",
+      "micyte_version": "0.8.0",
       "tools": [],
       "hub_tool": "",
       "descends_from": "",
@@ -508,7 +508,7 @@
         "path": "declarations/published_catalogue-1.0.0.micytepkg.json",
         "schema": "micyte.gadget.declaration.v1",
         "bytes": 2598,
-        "sha256": "b09cb67b3e6ddcce524870bae3a3c4ebbd5c393e1c9bf5ff85f9a10630eada96",
+        "sha256": "199d526c67183962806a7b3a9172c2e6839f96fe73a11b1e749013f9623fa589",
         "digest": "sha256:e489cd674bfbf1ec3d220a5c01d3b89f988a5e95e64bdd564f135088c12d9478"
       },
       "package": null
